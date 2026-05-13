@@ -1,0 +1,25 @@
+{
+  "name": "simple-static-server-nodejs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "engines": {
+    "node": "20.x || 22.x || 24.x"
+  },
+  "scripts": {
+  	"server": "node node_modules/.bin/http-server public/",
+    "heroku": "npm run server --  --port 9999",
+    "local": "npm run heroku -- -o"
+  },
+  "keywords": [
+    "node",
+    "heroku",
+    "http-server"
+  ],
+  "author": "Paul Roth <proth@salesforce.com>",
+  "license": "MIT",
+  "type": "",
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
+}
